@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover cute sarees, soft drapes, and limited drops at The Pallu Stories (@the.pallu.stories). Affordable, premium Indian boutique ethnic wear curated by Diksha. DM to order now! ✨">
+  <meta name="keywords" content="cute sarees online, affordable sarees, Instagram saree boutique, saree drops, ethnic wear for girls, pallu stories, designer sarees, cotton sarees, organza sarees, hand-painted sarees">
+  <title>The Pallu Stories | Cute Saree Boutique Online ✨</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Open Graph Meta for Socials -->
+  <meta property="og:title" content="The Pallu Stories | Cute Saree Boutique Online">
+  <meta property="og:description" content="Soft drapes, cute sarees, and limited drops made for your everyday ethnic moments. Curated with love by Diksha. 🌸">
+  <meta property="og:image" content="assets/hero_saree.png">
+  <meta property="og:url" content="https://instagram.com/the.pallu.stories">
+  
+  <!-- Favicon placeholder (Cute blossom) -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
+</head>
+<body>
+
+  <!-- Silk Preloader -->
+  <div id="preloader">
+    <div class="silk-thread-wrapper">
+      <div class="silk-thread"></div>
+      <div class="silk-thread-inner"></div>
+      <div class="preloader-logo">TPS</div>
+    </div>
+    <div class="preloader-text">unfolding cute stories...</div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo">
+        <span class="logo-main">The Pallu Stories</span>
+        <span class="logo-sub">Boutique Drops</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="#drops" class="nav-link">Saree Drops</a>
+        <a href="#reels" class="nav-link">Seen on Reels</a>
+        <a href="#moods" class="nav-link">Pick Your Mood</a>
+        <a href="#how-to-order" class="nav-link">How to Order</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="https://instagram.com/the.pallu.stories" target="_blank" class="ig-handle" id="header-ig">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>@the.pallu.stories</span>
+        </a>
+        
+        <button class="wishlist-btn" id="wishlist-btn" aria-label="View Wishlist">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span class="wishlist-count" id="wishlist-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="petal-container" id="petal-container"></div>
+    <div class="hero-container">
+      <div class="hero-content reveal">
+        <span class="hero-tag">Pinterest-Approved Saree Aesthetics</span>
+        <h1 class="hero-title">Every Pallu <br>Has a <span>Story.</span></h1>
+        <p class="hero-subtext">Cute sarees, soft premium drapes, and limited-edition handpicked drops made for your everyday ethnic moments.</p>
+        <div class="hero-actions">
+          <a href="#drops" class="btn btn-primary">Shop New Drops</a>
+          <a href="#how-to-order" class="btn btn-secondary">DM to Order</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual reveal">
+        <div class="hero-img-backdrop"></div>
+        <div class="hero-img-frame">
+          <!-- Fallback to a stunning pink saree drape close-up if hero_saree.png is unavailable, ensuring robust loading -->
+          <img src="assets/hero_saree.png" alt="Aesthetic ivory and blush pink silk saree close up" onerror="this.src='https://images.unsplash.com/photo-1610030469668-93535c17b6b3?q=80&w=600&auto=format&fit=crop';">
+        </div>
+        <div class="hero-decorative-badge">
+          <span class="badge-text">Fresh<br>Drop</span>
+          <span class="badge-icon">🌸</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. New Drops Section -->
+  <section class="drops-section" id="drops">
+    <div class="section-header reveal">
+      <span class="section-tag">Limited Pieces Only</span>
+      <h2 class="section-title">The Sweetheart Drops</h2>
+      <p class="section-subtitle">Aesthetic limited saree drops that sell out in hours. Click "DM to Buy" to secure yours instantly via Instagram or WhatsApp! 🤍</p>
+    </div>
+    
+    <div class="drops-grid reveal-stagger">
+      <!-- Product Card 1 -->
+      <div class="product-card" id="drop-1">
+        <button class="card-heart-btn" aria-label="Add to Wishlist" data-saree="Lilac Blossom Cotton">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </button>
+        <div class="product-img-wrapper">
+          <img src="assets/saree_drop1.png" class="product-img" alt="Lilac Blossom Cotton Saree" onerror="this.src='https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=600&auto=format&fit=crop';">
+          <div class="badge-container">
+            <span class="product-badge cute-pick">Cute Pick</span>
+            <span class="product-badge">Under ₹499</span>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-fabric">Mulmul Soft Cotton</span>
+          <h3 class="product-name">Lilac Blossom Mul</h3>
+          <div class="product-price-row">
+            <span class="product-price-label">Starting at</span>
+            <span class="product-price">₹449</span>
+          </div>
+          <button class="btn btn-gold product-cta-btn dm-buy-trigger" data-name="Lilac Blossom Mul Saree" data-price="₹449" data-img="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=600&auto=format&fit=crop">DM to Buy</button>
+        </div>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="product-card" id="drop-2">
+        <button class="card-heart-btn" aria-label="Add to Wishlist" data-saree="Sage Meadows Silk">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </button>
+        <div class="product-img-wrapper">
+          <img src="assets/saree_drop2.png" class="product-img" alt="Sage Meadows Silk Saree" onerror="this.src='https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=600&auto=format&fit=crop';">
+          <div class="badge-container">
+            <span class="product-badge">Limited Drop</span>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-fabric">Premium Soft Silk</span>
+          <h3 class="product-name">Sage Meadows Silk</h3>
+          <div class="product-price-row">
+            <span class="product-price-label">Starting at</span>
+            <span class="product-price">₹899</span>
+          </div>
+          <button class="btn btn-gold product-cta-btn dm-buy-trigger" data-name="Sage Meadows Silk Saree" data-price="₹899" data-img="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=600&auto=format&fit=crop">DM to Buy</button>
+        </div>
+      </div>
+
+      <!-- Product Card 3 -->
+      <div class="product-card" id="drop-3">
+        <button class="card-heart-btn" aria-label="Add to Wishlist" data-saree="Blush Rose Organza">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </button>
+        <div class="product-img-wrapper">
+          <img src="assets/saree_drop3.svg" class="product-img" alt="Blush Rose Organza Saree" onerror="this.src='https://images.unsplash.com/photo-1610030469668-93535c17b6b3?q=80&w=600&auto=format&fit=crop';">
+          <div class="badge-container">
+            <span class="product-badge pre-book">Pre-book</span>
+            <span class="product-badge cute-pick">Cute Pick</span>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-fabric">Hand-Painted Organza</span>
+          <h3 class="product-name">Blush Rose Organza</h3>
+          <div class="product-price-row">
+            <span class="product-price-label">Starting at</span>
+            <span class="product-price">₹699</span>
+          </div>
+          <button class="btn btn-gold product-cta-btn dm-buy-trigger" data-name="Blush Rose Organza Saree" data-price="₹699" data-img="assets/saree_drop3.svg">Pre-book Saree</button>
+        </div>
+      </div>
+
+      <!-- Product Card 4 -->
+      <div class="product-card" id="drop-4">
+        <button class="card-heart-btn" aria-label="Add to Wishlist" data-saree="Golden Champagne Tissue">
+          <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </button>
+        <div class="product-img-wrapper">
+          <img src="assets/saree_drop4.svg" class="product-img" alt="Golden Champagne Tissue Saree" onerror="this.src='https://images.unsplash.com/photo-1608962914077-f6b72cd79e12?q=80&w=600&auto=format&fit=crop';">
+          <div class="badge-container">
+            <span class="product-badge">Pre-book</span>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-fabric">Sheer Tissue Silk</span>
+          <h3 class="product-name">Champagne Tissue</h3>
+          <div class="product-price-row">
+            <span class="product-price-label">Starting at</span>
+            <span class="product-price">₹799</span>
+          </div>
+          <button class="btn btn-gold product-cta-btn dm-buy-trigger" data-name="Champagne Tissue Saree" data-price="₹799" data-img="assets/saree_drop4.svg">Pre-book Saree</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Reel-to-Shop Section -->
+  <section class="reels-section" id="reels">
+    <div class="reels-container">
+      <div class="section-header reveal">
+        <span class="section-tag">As Seen on Instagram</span>
+        <h2 class="section-title">Seen on Our Reels?</h2>
+        <p class="section-subtitle">Browse sarees styled live in our viral reels. Screen-grab your favorite look and drop a DM to book before someone else sweeps it! 🎬</p>
+      </div>
+      
+      <div class="reels-message-box reveal">
+        <span class="reels-message-icon">📸</span>
+        <div class="reels-message-text">Seen something cute on our reels? Take a screenshot, match the name, and DM us!</div>
+      </div>
+      
+      <div class="reels-grid reveal-stagger">
+        <!-- Reel 1 -->
+        <div class="reel-card dm-buy-trigger" data-name="Mulberry Pink Draped Saree (Reel 1)" data-price="₹549" data-img="assets/reel_cover1.svg">
+          <img src="assets/reel_cover1.svg" class="reel-img" alt="Reel Mulberry Pink drape" onerror="this.src='https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&w=600&auto=format&fit=crop';">
+          <div class="reel-overlay">
+            <button class="reel-play-btn" aria-label="Play Reel">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <span class="reel-tag">Viral Look 🌸</span>
+            <h3 class="reel-title">How we style our Blush Cotton Saree for College Farewell</h3>
+            <span class="reel-shop-cta">Screen-grab & DM</span>
+          </div>
+        </div>
+
+        <!-- Reel 2 -->
+        <div class="reel-card dm-buy-trigger" data-name="Golden Glow Zari Draper (Reel 2)" data-price="₹749" data-img="assets/reel_cover2.svg">
+          <img src="assets/reel_cover2.svg" class="reel-img" alt="Reel closet organizing" onerror="this.src='https://images.unsplash.com/photo-1608962914077-f6b72cd79e12?q=80&w=600&auto=format&fit=crop';">
+          <div class="reel-overlay">
+            <button class="reel-play-btn" aria-label="Play Reel">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <span class="reel-tag">Restock Alert ✨</span>
+            <h3 class="reel-title">Unboxing the pure gold tissue sarees restocked for Pre-orders</h3>
+            <span class="reel-shop-cta">Screen-grab & DM</span>
+          </div>
+        </div>
+
+        <!-- Reel 3 -->
+        <div class="reel-card dm-buy-trigger" data-name="Sage Meadows Classic (Reel 3)" data-price="₹899" data-img="assets/reel_cover3.svg">
+          <img src="assets/reel_cover3.svg" class="reel-img" alt="Reel silk saree closeup" onerror="this.src='https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=600&auto=format&fit=crop';">
+          <div class="reel-overlay">
+            <button class="reel-play-btn" aria-label="Play Reel">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <span class="reel-tag">Saree Hacks 💡</span>
+            <h3 class="reel-title">3 ways to drape a soft silk saree neatly under 5 minutes</h3>
+            <span class="reel-shop-cta">Screen-grab & DM</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="reels-footer reveal">
+        <a href="https://instagram.com/the.pallu.stories" target="_blank" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-top: -3px;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>Follow on Instagram</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inline CTA Splitter -->
+  <div class="inline-cta-section reveal">
+    <div class="inline-cta-text">Loved a piece? Tap the <span>Heart Icon</span> to add it to your screenshot wishlist! 🌸</div>
+  </div>
+
+  <!-- 4. Pick Your Pallu Mood Section (Bento Grid) -->
+  <section class="moods-section" id="moods">
+    <div class="section-header reveal">
+      <span class="section-tag">Match Your Vibes</span>
+      <h2 class="section-title">Pick Your Pallu Mood</h2>
+      <p class="section-subtitle">We drape for feelings, not just events. Choose the perfect ethnic mood aesthetic curated to complete your special day.</p>
+    </div>
+    
+    <div class="bento-grid reveal-stagger">
+      <!-- Bento Card 1 (Farewell) -->
+      <div class="bento-card col-3 row-2 dm-buy-trigger" data-name="Farewell Special Saree Selection" data-price="₹699" data-img="assets/reel_cover1.svg">
+        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&w=600&auto=format&fit=crop" class="bento-img" alt="College Farewell Mood" onerror="this.src='assets/reel_cover1.svg';">
+        <div class="bento-overlay">
+          <span class="bento-mood">Draped Elegance</span>
+          <h3 class="bento-title">College Farewell</h3>
+          <p class="bento-desc">Steal the spotlight in dreamy organza & floral mulmul sarees designed for final goodbyes and endless photos.</p>
+        </div>
+      </div>
+
+      <!-- Bento Card 2 (Festive) -->
+      <div class="bento-card col-3 dm-buy-trigger" data-name="Festive Occasion Saree Selection" data-price="₹899" data-img="assets/saree_drop2.png">
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=600&auto=format&fit=crop" class="bento-img" alt="Festive Day Mood" onerror="this.src='assets/saree_drop2.png';">
+        <div class="bento-overlay">
+          <span class="bento-mood">Glow & Shine</span>
+          <h3 class="bento-title">Festive Day</h3>
+          <p class="bento-desc">Rich gold borders & shimmering tissue silk to light up every Pooja & family celebration.</p>
+        </div>
+      </div>
+
+      <!-- Bento Card 3 (Simple Traditional) -->
+      <div class="bento-card col-3 dm-buy-trigger" data-name="Simple Traditional Saree Selection" data-price="₹449" data-img="assets/saree_drop1.png">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=600&auto=format&fit=crop" class="bento-img" alt="Simple Traditional Look" onerror="this.src='assets/saree_drop1.png';">
+        <div class="bento-overlay">
+          <span class="bento-mood">Pure Grace</span>
+          <h3 class="bento-title">Simple Traditional</h3>
+          <p class="bento-desc">Classic, light cotton weaves to keep you comfortable, graceful, and classic all day long.</p>
+        </div>
+      </div>
+
+      <!-- Bento Card 4 (Photoshoot) -->
+      <div class="bento-card col-2 dm-buy-trigger" data-name="Photoshoot Perfect Saree Selection" data-price="₹699" data-img="assets/saree_drop3.svg">
+        <img src="https://images.unsplash.com/photo-1610030469668-93535c17b6b3?q=80&w=600&auto=format&fit=crop" class="bento-img" alt="Cute Photoshoot Mood" onerror="this.src='assets/saree_drop3.svg';">
+        <div class="bento-overlay">
+          <span class="bento-mood">Camera Ready</span>
+          <h3 class="bento-title">Cute Photoshoot</h3>
+          <p class="bento-desc">Saturated soft pastels made for maximum aesthetic Instagram feeds.</p>
+        </div>
+      </div>
+
+      <!-- Bento Card 5 (Gift for Her) -->
+      <div class="bento-card col-4 dm-buy-trigger" data-name="Gift Special Saree Selection" data-price="₹799" data-img="assets/saree_drop4.svg">
+        <img src="https://images.unsplash.com/photo-1608962914077-f6b72cd79e12?q=80&w=600&auto=format&fit=crop" class="bento-img" alt="Gift for Her Mood" onerror="this.src='assets/saree_drop4.svg';">
+        <div class="bento-overlay">
+          <span class="bento-mood">Packed with Love</span>
+          <h3 class="bento-title">Gift for Her</h3>
+          <p class="bento-desc">Surprise your bestie, sister, or mother with curated drapes sent in hand-painted boxes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Why Shop With Us Section -->
+  <section class="why-section" id="why">
+    <div class="section-header reveal">
+      <span class="section-tag">Made Differently</span>
+      <h2 class="section-title">Why Shop Our Stories?</h2>
+      <p class="section-subtitle">We are not a standard corporate store. We are a cute local boutique created by saree lovers, for saree lovers.</p>
+    </div>
+    
+    <div class="why-grid reveal-stagger">
+      <!-- Card 1 -->
+      <div class="why-card">
+        <div class="why-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3 class="why-title">Cute Affordable Drops</h3>
+        <p class="why-desc">Affordable boutique pieces ranging under ₹499 to ₹899. Premium fashion doesn't have to hurt your pocket.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="why-card">
+        <div class="why-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5c0-3.78 3.4-6.86 8.55-11.54L12 21.35z"/></svg>
+        </div>
+        <h3 class="why-title">Limited Pieces</h3>
+        <p class="why-desc">We only stock a few pieces of each saree. Your draped look remains uniquely yours, never mass-produced.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="why-card">
+        <div class="why-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 class="why-title">Easy DM Ordering</h3>
+        <p class="why-desc">No complicated cart logins. Just screenshot what you love and send a DM to book instantly with personalized help.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="why-card">
+        <div class="why-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="why-title">Soft Ethnic Styling</h3>
+        <p class="why-desc">Curated colors that complement Gen-Z preferences, matching pastel aesthetics and minimalist drapes perfectly.</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="why-card">
+        <div class="why-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        </div>
+        <h3 class="why-title">Pre-book Available</h3>
+        <p class="why-desc">Fell in love with a sold-out drop? Pre-book options let you request custom weavers to remake the magic just for you.</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="why-card">
+        <div class="why-icon-wrapper">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="why-title">Curated With Care</h3>
+        <p class="why-desc">Every piece is handpicked, individually ironed, packed beautifully with fresh dry jasmine, and sent with love.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Gallery Section -->
+  <section class="gallery-section" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-tag">Aesthetic Snaps</span>
+      <h2 class="section-title">The Boutique Diaries</h2>
+      <p class="section-subtitle">Real fabric weaves, aesthetic packaging closeups, and beautiful saree moments shared by our cute customers.</p>
+    </div>
+    
+    <div class="gallery-grid reveal-stagger">
+      <div class="gallery-item span-2">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=600&auto=format&fit=crop" alt="Premium fabric detail" onerror="this.src='assets/saree_drop1.png';">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">📸</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1610030469668-93535c17b6b3?q=80&w=600&auto=format&fit=crop" alt="Model draping close up" onerror="this.src='assets/saree_drop3.svg';">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">🌸</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=600&auto=format&fit=crop" alt="Fresh jasmine styling flowers" onerror="this.src='assets/hero_saree.png';">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">✨</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1608962914077-f6b72cd79e12?q=80&w=600&auto=format&fit=crop" alt="Saree box packaging details" onerror="this.src='assets/saree_drop4.svg';">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">📦</span></div>
+      </div>
+      <div class="gallery-item span-2">
+        <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?q=80&w=600&auto=format&fit=crop" alt="Beautiful silk thread close up" onerror="this.src='assets/saree_drop2.png';">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">🤍</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&w=600&auto=format&fit=crop" alt="Customer twirling moment" onerror="this.src='assets/reel_cover1.svg';">
+        <div class="gallery-overlay"><span class="gallery-overlay-icon">🌸</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Customer Love Section -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="section-header reveal">
+      <span class="section-tag">Loved by Hundreds</span>
+      <h2 class="section-title">Customer Love Notes</h2>
+      <p class="section-subtitle">Read what our cute customers say when they open their floral jasmine-scented saree packages. ✨</p>
+    </div>
+    
+    <div class="testimonials-slider reveal-stagger">
+      <!-- Testimonial 1 -->
+      <div class="testimonial-card">
+        <div class="rating-stars">★★★★★</div>
+        <p class="testimonial-text">"Omg Diksha! The Blush Pink Organza saree arrived today and it is so beautiful and light! Smells absolutely heavenly like jasmine flowers too. Got literally 50 compliments at my farewell!"</p>
+        <div class="testimonial-user">
+          <div class="user-avatar-placeholder">R</div>
+          <div class="user-details">
+            <h4 class="user-name">Rhea Malhotra</h4>
+            <span class="user-handle">@rhea_malhotra98</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="testimonial-card">
+        <div class="rating-stars">★★★★★</div>
+        <p class="testimonial-text">"The Mulmul cotton is literally softest fabric ever. Spoke directly to Diksha on DM, she helped me choose the pastel shade for my photoshoot. Super easy ordering!"</p>
+        <div class="testimonial-user">
+          <div class="user-avatar-placeholder">P</div>
+          <div class="user-details">
+            <h4 class="user-name">Prisha Sen</h4>
+            <span class="user-handle">@prisha.sen.aesthetic</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="testimonial-card">
+        <div class="rating-stars">★★★★★</div>
+        <p class="testimonial-text">"Pre-booked the Lilac Blossom cotton drop and it came within 5 days! The stitching, border finish, and the handwritten note was so cute. Highly recommend shopping here!"</p>
+        <div class="testimonial-user">
+          <div class="user-avatar-placeholder">A</div>
+          <div class="user-details">
+            <h4 class="user-name">Ananya Roy</h4>
+            <span class="user-handle">@ananya_roy_drapes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Small Founder Trust Note -->
+  <section class="founder-section reveal">
+    <div class="founder-box">
+      <!-- Soft female founder portrait placeholder with inline SVG floral circle fallback if Unsplash fails offline -->
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300&auto=format&fit=crop" class="founder-img" alt="Diksha - Saree Curator & Founder" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%23FFF5F6%22 stroke=%22%23E8A5B2%22 stroke-width=%222%22/><text x=%2250%25%22 y=%2255%25%22 font-family=%22serif%22 font-size=%2235%22 text-anchor=%22middle%22 fill=%22%23601D2C%22>D</text></svg>';">
+      <p class="founder-text">"I started The Pallu Stories because I believe every drape holds an emotion, a laugh, and a story. We source directly from local artisan weavers to bring you soft, cute, lightweight sarees that feel like a second skin. Thank you for letting our sarees be part of your memories."</p>
+      <span class="founder-sig">Curated with love by Diksha. 🌸</span>
+    </div>
+  </section>
+
+  <!-- 9. How to Order Timeline -->
+  <section class="timeline-section" id="how-to-order">
+    <div class="section-header reveal">
+      <span class="section-tag">Seamless Order Flow</span>
+      <h2 class="section-title">How To Order Your Saree</h2>
+      <p class="section-subtitle">Since we curate limited-edition drops, we handle booking personally to ensure a flawless experience.</p>
+    </div>
+    
+    <div class="timeline-container">
+      <div class="timeline-line"></div>
+      
+      <!-- Step 1 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-badge">1</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Pick Your Saree</h3>
+          <p class="timeline-desc">Browse our "New Drops" grid or "Seen on Reels" section and select the drape that steals your heart.</p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-badge">2</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Screenshot or Choose Name</h3>
+          <p class="timeline-desc">Take a screen grab of the saree or click the **"DM to Buy"** button right here to pull up the booking modal.</p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-badge">3</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Send to WhatsApp or Instagram DM</h3>
+          <p class="timeline-desc">Our booking buttons open WhatsApp or Instagram directly with a pre-written message containing the saree details.</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-badge">4</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Confirm Pre-booking & Payment</h3>
+          <p class="timeline-desc">Diksha or our team checks availability instantly, coordinates customization if needed, and shares simple UPI payment options.</p>
+        </div>
+      </div>
+
+      <!-- Step 5 -->
+      <div class="timeline-item reveal">
+        <div class="timeline-badge">5</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Get Your Cute Saree!</h3>
+          <p class="timeline-desc">Your saree is handpicked, packaged with fresh dried jasmines, ironed, and shipped with tracking right to your doorstep! 📦✨</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Final CTA Section -->
+  <section class="final-cta-section" id="final-cta">
+    <div class="petal-container" id="final-petal-container"></div>
+    <div class="final-cta-container reveal">
+      <h2 class="final-cta-title">Your Next Cute Saree is Waiting.</h2>
+      <p class="final-cta-urgency">🌸 Limited pieces. New weekly drops. Pre-book yours before it's gone forever!</p>
+      
+      <div class="final-cta-buttons">
+        <button class="btn btn-gold dm-buy-trigger" data-name="Boutique Drop Saree" data-price="Best Offer" data-img="assets/hero_saree.png">WhatsApp Order Now</button>
+        <a href="https://instagram.com/the.pallu.stories" target="_blank" class="btn btn-primary">Instagram DM Booking</a>
+        <a href="#drops" class="btn btn-secondary">View New Drops</a>
+      </div>
+      
+      <div class="final-cta-socials">
+        <span>Connect:</span>
+        <a href="https://instagram.com/the.pallu.stories" target="_blank">@the.pallu.stories</a>
+        <span>|</span>
+        <a href="https://wa.me/919999999999?text=Hi%2C%20I'd%20love%20to%20order%20a%20cute%20saree!" target="_blank">WhatsApp Chat</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-main" style="font-size: 2rem;">The Pallu Stories</span><br>
+        <span class="logo-sub" style="letter-spacing: 4px;">Every Pallu Has a Story</span>
+      </div>
+      <p class="footer-text">The Pallu Stories is a soft feminine, Pinterest-inspired boutique brand. All products are hand-curated and sourced directly from traditional artisan weavers across India. Curated with love by Diksha.</p>
+      <div class="copyright">© 2026 The Pallu Stories. All Rights Reserved. Made for modern ethnic moments.</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile CTA Footer (High Conversion) -->
+  <div class="sticky-footer">
+    <div class="sticky-footer-grid">
+      <a href="https://wa.me/919999999999?text=Hi%2C%20I%20saw%20your%20saree%20boutique%20website%20and%20want%20to%20book%20a%20cute%20drop!%20%E2%9C%A8" target="_blank" class="btn btn-gold sticky-btn" id="sticky-wa">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.982L2 22l5.202-1.362a9.92 9.92 0 004.808 1.226h.003c5.502 0 9.99-4.479 9.99-9.987C22.003 6.478 17.517 2 12.012 2zm5.795 14.243c-.24.675-1.223 1.258-1.684 1.306-.46.048-.909.227-2.92-.582-2.42-.975-3.974-3.418-4.094-3.578-.12-.16-1.003-1.332-1.003-2.54 0-1.209.633-1.802.857-2.05.224-.249.497-.31.662-.31.166 0 .331.002.476.009.15.007.351-.057.55.43.2.49.684 1.665.742 1.785.059.12.098.26.019.414-.079.156-.12.253-.24.394-.12.14-.251.312-.359.419-.12.12-.244.251-.106.49.139.237.616 1.011 1.32 1.639.907.807 1.67 1.056 1.908 1.176.238.12.378.102.518-.059.14-.16.597-.696.757-.936.16-.24.32-.2.537-.12.218.08 1.383.652 1.622.771.24.12.399.18.458.28.059.1.059.58-.181 1.255z"/></svg>
+        <span>WhatsApp Order</span>
+      </a>
+      <a href="https://instagram.com/the.pallu.stories" target="_blank" class="btn btn-primary sticky-btn" id="sticky-ig">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>Instagram DM</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- DM Order Glassmorphism Modal -->
+  <div class="modal-overlay" id="order-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close modal">✕</button>
+      
+      <div class="modal-header">
+        <h3 class="modal-title">Book Your Drape</h3>
+        <span class="modal-subtitle">Direct Boutique Order</span>
+      </div>
+      
+      <div class="modal-body">
+        <div class="modal-product-summary">
+          <img src="" id="modal-img" class="modal-product-img" alt="Selected Saree">
+          <div class="modal-product-details">
+            <h4 id="modal-saree-name">Saree Name</h4>
+            <p id="modal-saree-price">Starting at ₹000</p>
+          </div>
+        </div>
+        
+        <p class="modal-instructions">Tap the box below to **copy your booking message**, then choose WhatsApp or Instagram to paste & send. Simple and cute! ✨</p>
+        
+        <div class="modal-copy-box" id="copy-box">
+          <div class="copy-toast" id="copy-toast">Copied! ✨</div>
+          <span class="copy-message-text" id="booking-msg">Hi! I saw the 'Saree Name' on your website and would love to pre-book this cute drape! Is it available? 🌸</span>
+          <svg class="copy-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </div>
+        
+        <div class="modal-actions">
+          <a href="#" target="_blank" class="btn modal-btn whatsapp" id="modal-whatsapp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="vertical-align: middle; margin-right: 6px;"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.982L2 22l5.202-1.362a9.92 9.92 0 004.808 1.226h.003c5.502 0 9.99-4.479 9.99-9.987C22.003 6.478 17.517 2 12.012 2zm5.795 14.243c-.24.675-1.223 1.258-1.684 1.306-.46.048-.909.227-2.92-.582-2.42-.975-3.974-3.418-4.094-3.578-.12-.16-1.003-1.332-1.003-2.54 0-1.209.633-1.802.857-2.05.224-.249.497-.31.662-.31.166 0 .331.002.476.009.15.007.351-.057.55.43.2.49.684 1.665.742 1.785.059.12.098.26.019.414-.079.156-.12.253-.24.394-.12.14-.251.312-.359.419-.12.12-.244.251-.106.49.139.237.616 1.011 1.32 1.639.907.807 1.67 1.056 1.908 1.176.238.12.378.102.518-.059.14-.16.597-.696.757-.936.16-.24.32-.2.537-.12.218.08 1.383.652 1.622.771.24.12.399.18.458.28.059.1.059.58-.181 1.255z"/></svg>
+            <span>Send on WhatsApp</span>
+          </a>
+          <a href="https://instagram.com/the.pallu.stories" target="_blank" class="btn modal-btn instagram" id="modal-instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            <span>Send on Instagram DM</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Micro-Toast Notification -->
+  <div class="micro-toast" id="wishlist-toast">
+    <span class="micro-toast-icon">🌸</span>
+    <span id="wishlist-toast-text">Added to your wishlist! Screenshot & DM us to buy.</span>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

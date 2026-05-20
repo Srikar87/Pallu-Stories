@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 567" width="100%" height="100%">
+  <defs>
+    <linearGradient id="reelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A5B899"/>
+      <stop offset="60%" stop-color="#7C926E"/>
+      <stop offset="100%" stop-color="#52403C"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#reelGrad)"/>
+  
+  <!-- Stylized drape pleats line art -->
+  <g stroke="#FAF9F6" stroke-width="1.2" stroke-opacity="0.35" fill="none" transform="translate(40, 100) scale(1.1)">
+    <path d="M40,320 C80,300 120,380 160,350 C180,330 190,260 200,230" />
+    <path d="M50,320 C90,300 130,380 170,350 C190,330 200,260 210,230" />
+    <path d="M60,320 C100,300 140,380 180,350 C200,330 210,260 220,230" />
+    <path d="M70,320 C110,300 150,380 190,350 C210,330 220,260 230,230" />
+  </g>
+  
+  <!-- Play Icon Outline -->
+  <circle cx="160" cy="283" r="30" fill="#FAF9F6" fill-opacity="0.15" stroke="#FAF9F6" stroke-width="2" stroke-opacity="0.5"/>
+  <polygon points="152,268 175,283 152,298" fill="#FAF9F6" fill-opacity="0.9"/>
+  
+  <!-- Text Label Overlay -->
+  <rect x="20" y="470" width="280" height="70" rx="10" fill="#000000" fill-opacity="0.3" stroke="#FAF9F6" stroke-width="0.5" stroke-opacity="0.15"/>
+  <text x="35" y="498" font-family="'Cormorant Garamond', serif" font-size="16" font-weight="bold" fill="#FAF9F6">3 Ways to Pleat a Silk Saree</text>
+  <text x="35" y="522" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="bold" fill="#FFD1DC" letter-spacing="1">SAREE HACKS 💡</text>
+</svg>
